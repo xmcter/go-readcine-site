@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="readcine 各站入口：电影、AI 情报站。">
+<meta name="description" content="readcine 各站入口：电影、readcine 情报站。">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta name="mobile-web-app-capable" content="yes">
@@ -27,7 +27,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ReadCine">
 <meta property="og:title" content="readcine · 导航">
-<meta property="og:description" content="readcine 各站入口：电影、AI 情报站。">
+<meta property="og:description" content="readcine 各站入口：电影、readcine 情报站。">
 <meta property="og:url" content="https://readcine.com/">
 <meta property="og:image" content="https://readcine.com/og.png">
 <meta property="og:image:width" content="1200">
@@ -128,7 +128,7 @@
 const SERVICES = [
   // 公网站点挂在这里。只给自己用的放在 /private/。
   { id: 'movie', icon: '/icons/movie.svg', name: '电影', desc: '资讯与导赏合流页：资讯为默认标签，导赏为第二标签。', url: 'https://guide.readcine.com/cinema.html', fallback: 'https://news.readcine.com' },
-  { id: 'ai', icon: '/icons/ai.svg', name: 'AI 情报站', desc: '限时额度、免费机会与优惠折扣，优先看仍可领取的福利。', url: 'https://ai.readcine.com/', fallback: 'https://ai.readcine.com' },
+  { id: 'ai', icon: '/icons/ai.svg', name: 'readcine 情报站', desc: '限时额度、免费机会与优惠折扣，优先看仍可领取的福利。', url: 'https://ai.readcine.com/', fallback: 'https://ai.readcine.com' },
 ];
 const PEEK_IDS = new Set(['movie','ai']); // 有「最近更新」的卡片，先占位
 const JUNK_RE = /(ARASHI|AROUND ASIA|演唱会|音乐会|巡演|音乐节|concert|tour live|MV合集)/i;
